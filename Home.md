@@ -12,7 +12,7 @@ AutSPACEs is a community and a citizen science platform which will be used to in
 4. **Change**: use research done on the dataset to inform policy-makers and people who build and design environments how to make those spaces better for autistic people.
 
 ## Who is behind AutSPACEs? 
-AutSPACEs is a collaborative project between The Alan Turing Institute – the UK's national institute for data science and AI – and Autistica, the UK's biggest research charity on Autism. But AutSPACEs is also _you_, as we are a citizen science community it is also run, shaped, and designed by its participants. You can find all of our contributors on the project [README](https://github.com/alan-turing-institute/AutSPACEs)
+AutSPACEs is a collaborative project between The Alan Turing Institute – the UK's national institute for data science and AI – and Autistica, the UK's biggest research charity on Autism. But AutSPACEs is also _you_, as we are a citizen science community it is also run, shaped, and designed by its participants. You can find all of our contributors on the project [README](https://github.com/alan-turing-institute/AutSPACEs#contributors).
 
 
 ## How does AutSPACEs work?
