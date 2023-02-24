@@ -4,7 +4,7 @@ These meetings take place each first Thursday of the month, between 12:00-13:30 
 
 ## Next meetup:
 
-Our next meetup is scheduled for March 2, 2023. More details will be here soon!
+Our next meetup is scheduled for March 2, 2023, between 12:00 and 13:30 GMT. [Check the details of the agenda and how to join](https://docs.google.com/document/d/1DAir3_FMzZ5vSSVINiLHoiMv3bc2t2dMHWpG9jSIH80/edit#).
 
 ## Past meetups: 
 
