@@ -4,7 +4,7 @@ These meetings take place each first Thursday of the month, between 12:00-13:30 
 
 ## Next meetup:
 
-Our next meetup is scheduled for May 4, 2023, between 12:00 and 13:30 GMT. [Read the agenda](https://docs.google.com/document/d/1mYcTs0kfh8HWK1X87Wc5whARrhH_Rm9xaw2a-uT6UFs/edit)!
+Our next meetup is scheduled for June 1, 2023, between 12:00 and 13:30 GMT. Agenda to follow.
 
 ## Past meetups: 
 
@@ -13,3 +13,4 @@ Here you can find the links to meeting minutes of prior meetups:
 - [February 02, 2023](https://docs.google.com/document/d/1gedt_rxu3Ag9-DNGtaxa7MaAJPivpUK_7Gkky90xx6U/edit#)
 - [March 02, 2023](https://docs.google.com/document/d/1DAir3_FMzZ5vSSVINiLHoiMv3bc2t2dMHWpG9jSIH80/edit#).
 - **No meetup in April, due to too many holidays!**
+- [May 04, 2023](https://docs.google.com/document/d/1mYcTs0kfh8HWK1X87Wc5whARrhH_Rm9xaw2a-uT6UFs/edit)
