@@ -14,4 +14,5 @@ Here you can find the links to meeting minutes of prior meetups:
 - [March 02, 2023](https://docs.google.com/document/d/1DAir3_FMzZ5vSSVINiLHoiMv3bc2t2dMHWpG9jSIH80/edit#)
 - **No meetup in April, due to too many holidays!**
 - [May 04, 2023](https://docs.google.com/document/d/1mYcTs0kfh8HWK1X87Wc5whARrhH_Rm9xaw2a-uT6UFs/edit)
-- [July 01, 2023](https://docs.google.com/document/d/1dUGx5RyqpPI7-imccKlpAi3e464FXgH_7g8SUatrg_M/edit#)
+- [June 01, 2023](https://docs.google.com/document/d/1dUGx5RyqpPI7-imccKlpAi3e464FXgH_7g8SUatrg_M/edit#)
+- [July 06, 2023](https://docs.google.com/document/d/1mYcTs0kfh8HWK1X87Wc5whARrhH_Rm9xaw2a-uT6UFs/edit)
