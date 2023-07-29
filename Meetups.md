@@ -4,7 +4,7 @@ These meetings take place each first Thursday of the month, between 12:00-13:30 
 
 ## Next meetup:
 
-Our next meetup is scheduled for August 3, 2023, between 12:00 and 13:30 London time. The tentative agenda for the meeting is available here: 
+Our next meetup is scheduled for August 3, 2023, between 12:00 and 13:30 London time. The tentative agenda for the meeting is available here: https://docs.google.com/document/d/1hr5HedTQDGlwD2v70JGyqNXlZJtm8ec028rEFMDU3gM/edit
 
 ## Past meetups: 
 
