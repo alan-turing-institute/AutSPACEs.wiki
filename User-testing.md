@@ -31,4 +31,4 @@ To participate, please email [Georgia Aitkenhead](mailto:gaitkenhead@turing.ac.u
 
 # Where can I find additional information about AutSPACEs?
 
-[Our Participant Information Sheet](LINK) outlines more information about this specific study. If you want to learn more about the AutSPACEs project in itself, you [can also visit our additional documentation](LINK).
+[Our Participant Information Sheet](LINK) outlines more information about this specific study. If you want to learn more about the AutSPACEs project in itself, you [can also visit our additional documentation](https://github.com/alan-turing-institute/AutSPACEs/wiki).
