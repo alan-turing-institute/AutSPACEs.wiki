@@ -19,7 +19,7 @@ If you consent to it, the user testing will be recorded to allow a better analys
 
 As a thank you for your time and input, you will be given a £25 voucher after the user testing session. You can stop the session at any time and will still receive a voucher as a thank you for your time. 
 
-You can [find more detailed information about the study in our Participant Information Sheet](LINK). This study has been approved by the _The Alan Turing Institute’s Ethics Committee_ on July 21, 2023. 
+You can [find more detailed information about the study in our Participant Information Sheet](https://github.com/alan-turing-institute/AutSPACEs/blob/main/00-project-documentation/community/user-tests/AutSPACEs%20User%20Testing_%20Participant%20Information%20Sheet.pdf). This study has been approved by the _The Alan Turing Institute’s Ethics Committee_ on July 21, 2023. 
 
 # Who can participate? 
 
