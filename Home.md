@@ -26,3 +26,17 @@ Once launched, users of the AutSPACEs platform will have the option to view othe
 The platform is being developed using the Python/Django web development framework. Users will be able to share experiences through a website which will then be deposited into a backend database supported by [Open Humans](https://github.com/OpenHumans). The platform is entirely open source. All code is available to be used and adapted. Everyone is invited to contribute. 
 
 The design for the platform is created according to specifications made by autistic people and their supporters. It is build with, for, and by the autistic community. In this Wiki you can find more information about this.
+
+## What are the AutSPACEs values?
+
+### "Nothing About Us Without Us"
+
+We believe that the people who will be affected most by research should have opportunities to make decisions, set the direction, and be involved in the research process throughout.
+
+### Allied to autistic people
+
+We believe that the world should work for autistic people so that they can flourish as well as function, and we share a mission with our original sponsor Autistica for autistic people have happier, healthier, longer lives. Autism research should fundamentally serve autistic people and improve their lives. 
+
+### Your data your choice
+
+We believe you should have control over how your data is shared and who it is shared with. We will never sell your data. 
