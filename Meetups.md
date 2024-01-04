@@ -20,5 +20,5 @@ Here you can find the links to meeting minutes of prior meetups:
 - [September 07, 2023](https://docs.google.com/document/d/1XGJiSFSNvHV08_oqIUkTvEoHGcU37xgocTxFHdbdq7U/edit#heading=h.7f28vh3w1oai)
 - [October 05, 2023](https://docs.google.com/document/d/1BL6eMK2-YIuCesH35FeKO05olX_94c8SVtsEVkq_Ybk/edit#heading=h.7f28vh3w1oai)
 - [November 02, 2023](https://docs.google.com/document/d/1BL6eMK2-YIuCesH35FeKO05olX_94c8SVtsEVkq_Ybk/edit#heading=h.7f28vh3w1oai) 
-- [December 07, 2023[(https://docs.google.com/document/d/1s0fUwLS3kk4oOYSg1wGwDjdtXLhP3exnseIQrYtK5AE/edit)
+- [December 07, 2023](https://docs.google.com/document/d/1s0fUwLS3kk4oOYSg1wGwDjdtXLhP3exnseIQrYtK5AE/edit)
 - [January 04, 2024](https://docs.google.com/document/d/1bm9hOH8WaDeNFEjGGqiA9Pi61lShu2VMzCUQHO6gZ0A/edit)
