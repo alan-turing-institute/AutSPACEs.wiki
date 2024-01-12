@@ -21,7 +21,7 @@ Here you can find the links to meeting minutes of prior meetups:
 - [September 09, 2021](https://docs.google.com/document/d/1j9LZ3x0nYlaxRj7bbdJrh7AtXlxsHfF3CvwiBIfVILQ/edit#heading=h.7f28vh3w1oai)
 - [September 23 2021](https://docs.google.com/document/d/16arwN-MuW370sb2JHa2mjOZo9EA7MM5BWUWGR4oQxvY/edit#heading=h.7f28vh3w1oai)
 - [October 14, 2021](https://docs.google.com/document/d/1HrMDtPG0ffLb5OiCEgaE_r27hM2dLMaROYW-gr1JtGw/edit#heading=h.7f28vh3w1oai)
- [October 28, 2021](https://docs.google.com/document/d/19gUHi1yKhVpcpDZwoS9AgWwGhbbM0vc-aemUzbSYhEs/edit#heading=h.7f28vh3w1oai)
+[October 28, 2021(https://docs.google.com/document/d/19gUHi1yKhVpcpDZwoS9AgWwGhbbM0vc-aemUzbSYhEs/edit#heading=h.7f28vh3w1oai)
 - [November 25, 2021](https://docs.google.com/document/d/1V8jYBZGhSLEcfTXfYGb-L-TtnXL7TqTa0KCK8eLMwSA/edit#heading=h.7f28vh3w1oai)
 - [December 23, 2021](https://docs.google.com/document/d/1X_9Ha4YJpW4cM5TvbTKzQjVp52Yd0kFo5u3PPI5aD5I/edit#heading=h.7f28vh3w1oai)
 - [January 13, 2022](https://docs.google.com/document/d/1z5np61KzDPvbF_PqoiAjFRhmVn0kR1zsVPV3XyBdMvY/edit#heading=h.7f28vh3w1oai)
