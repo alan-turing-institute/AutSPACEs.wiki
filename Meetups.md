@@ -10,6 +10,7 @@ Our next meetup is scheduled for February 01, 2023, between 12:00 and 13:30 Lond
 
 Here you can find the links to meeting minutes of prior meetups: 
 
+- [February 25, 2021](https://docs.google.com/document/d/1sI9S12DWwphEakTeYymrv6C868mYP12-LaOurRPOzZI/edit)
 - [February 02, 2023](https://docs.google.com/document/d/1gedt_rxu3Ag9-DNGtaxa7MaAJPivpUK_7Gkky90xx6U/edit#)
 - [March 02, 2023](https://docs.google.com/document/d/1DAir3_FMzZ5vSSVINiLHoiMv3bc2t2dMHWpG9jSIH80/edit#)
 - **No meetup in April, due to too many holidays!**
