@@ -25,10 +25,10 @@ Here you can find the links to meeting minutes of prior meetups:
 - [November 25, 2021](https://docs.google.com/document/d/1V8jYBZGhSLEcfTXfYGb-L-TtnXL7TqTa0KCK8eLMwSA/edit#heading=h.7f28vh3w1oai)
 - [December 23, 2021](https://docs.google.com/document/d/1X_9Ha4YJpW4cM5TvbTKzQjVp52Yd0kFo5u3PPI5aD5I/edit#heading=h.7f28vh3w1oai)
 - [January 13, 2022](https://docs.google.com/document/d/1z5np61KzDPvbF_PqoiAjFRhmVn0kR1zsVPV3XyBdMvY/edit#heading=h.7f28vh3w1oai)
-- [February 02, 2023](https://docs.google.com/document/d/1gedt_rxu3Ag9-DNGtaxa7MaAJPivpUK_7Gkky90xx6U/edit#)
 - [February 10, 2022](https://docs.google.com/document/d/1p0gIWCD72Jp7yJj-7wFpGMLGtHYTRa2xyY3DYGm75Z8/edit#heading=h.si49qufp0r6v)
 - [February 24, 2022](https://docs.google.com/document/d/1q0KBqx_X9Eh6i3x9kSzVVS8bIbBg6ucVkFLnkxLkDEQ/edit#heading=h.si49qufp0r6v)
 - [March 24, 2022](https://docs.google.com/document/d/1zlznkUp273-j3hot2YDvQVHj9h-fY-gMKyggNYSbdMY/edit#heading=h.si49qufp0r6v)
+- [February 02, 2023](https://docs.google.com/document/d/1gedt_rxu3Ag9-DNGtaxa7MaAJPivpUK_7Gkky90xx6U/edit#)
 - [March 02, 2023](https://docs.google.com/document/d/1DAir3_FMzZ5vSSVINiLHoiMv3bc2t2dMHWpG9jSIH80/edit#)
 - **No meetup in April, due to too many holidays!**
 - [May 04, 2023](https://docs.google.com/document/d/1mYcTs0kfh8HWK1X87Wc5whARrhH_Rm9xaw2a-uT6UFs/edit)
