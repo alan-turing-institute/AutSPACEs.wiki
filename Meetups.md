@@ -4,7 +4,7 @@ These meetings take place each first Thursday of the month, between 12:00-13:30 
 
 ## Next meetup:
 
-Our next meetup is scheduled for June 06, 2024, between 12:00 and 13:30 London time. The tentative agenda for the meeting will be available soon!
+Our next meetup is scheduled for June 06, 2024, between 12:00 and 13:30 London time. The tentative agenda for the meeting is available here: https://docs.google.com/document/d/1BugX18HOadIVo8ABqo1E_Cgs6ldFn9XTEYSm85nITgg/edit#heading=h.7f28vh3w1oai
 
 ## Past meetups: 
 
@@ -44,3 +44,4 @@ Here you can find the links to meeting minutes of prior meetups:
 - [March 07, 2024](https://docs.google.com/document/d/1ujXRT9sU10iJGEQQCi6gXGHXWPzFZGv4Ojk6Z8TaB38/edit#heading=h.7f28vh3w1oai)
 - [April 04, 2024](https://docs.google.com/document/d/1VVO-Q64P273QGkjalTr3t7X_XBb5nvsp1apPaVYc5B8/edit#heading=h.7f28vh3w1oai)
 - [May 02, 2024](https://docs.google.com/document/d/1Ze30g4QkYfpsSVUlfpD01iLGtJdcagOkq2bzBOp1HV0/edit#heading=h.7f28vh3w1oai)
+- [June 06, 2024](https://docs.google.com/document/d/1BugX18HOadIVo8ABqo1E_Cgs6ldFn9XTEYSm85nITgg/edit#heading=h.7f28vh3w1oai)
